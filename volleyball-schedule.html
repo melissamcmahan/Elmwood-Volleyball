@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Elmwood Raiders Volleyball</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Raiders VB">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#2d8a3e">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+  :root{
+    --court: #2d8a3e;
+    --court-line: #ffffff;
+    --ink: #171a17;
+    --muted: #5b6158;
+    --win: #2d8a3e;
+    --loss: #23241f;
+    --paper: #f7f8f5;
+  }
+  *{ box-sizing: border-box; }
+  body{
+    margin:0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .header{
+    background:
+      radial-gradient(circle, rgba(255,255,255,0.35) 1.6px, transparent 1.8px),
+      linear-gradient(150deg, #4bc064 0%, #2d8a3e 55%, #1f6b2c 100%);
+    background-size: 16px 16px, 100% 100%;
+    background-position: 0 0, 0 0;
+    color: var(--court-line);
+    padding: 30px 20px 34px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0 0 28px 28px;
+  }
+  .header .ball-bg{
+    position:absolute;
+    top: -14px;
+    right: -10px;
+    font-size: 120px;
+    line-height: 1;
+    opacity: 0.92;
+    pointer-events:none;
+    transform: rotate(10deg);
+    z-index: 1;
+  }
+  .header .ball-sm{
+    position:absolute;
+    font-size: 30px;
+    opacity: 0.3;
+    pointer-events:none;
+  }
+  .header .ball-sm.b1{ top: 20px; left: 6%; transform: rotate(-15deg); }
+  .header .content{ position:relative; z-index:2; }
+  .header h1{
+    margin:0;
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    line-height: 1.1;
+  }
+  .header p{
+    margin: 4px 0 0;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: rgba(255,255,255,0.85);
+  }
+  .record{
+    display:flex;
+    gap: 10px;
+    margin-top: 18px;
+  }
+  .record .box{
+    flex:1;
+    background: rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 10px 8px;
+    text-align:center;
+  }
+  .record .box .n{ font-size: 22px; font-weight: 700; }
+  .record .box .l{ font-size: 11px; color: rgba(244,241,234,0.7); text-transform: uppercase; letter-spacing: 0.06em; }
+  .record .box.wins .n{ color: #8fd6a8; }
+  .record .box.losses .n{ color: #f0a591; }
+
+  .list{ padding: 16px 14px 40px; max-width: 480px; margin: 0 auto; }
+  .section-label{
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 18px 4px 8px;
+  }
+  .game{
+    background: #fff;
+    border: 1px solid #e4e0d3;
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    display:flex;
+    align-items:center;
+    gap: 12px;
+  }
+  .game .date{
+    width: 52px;
+    text-align:center;
+    flex-shrink:0;
+  }
+  .game .date .dow{ font-size: 10px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .game .date .num{ font-size: 20px; font-weight: 700; color: var(--ink); line-height:1.1; }
+  .game .info{ flex:1; min-width:0; }
+  .game .weekday{ font-size: 11.5px; font-weight: 700; color: var(--win); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
+  .game .opp{ font-size: 15px; font-weight: 600; }
+  .game .meta{ font-size: 12.5px; color: var(--muted); margin-top:2px; }
+  .game .home-tag{
+    display:inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 5px;
+    margin-left: 6px;
+    text-transform: uppercase;
+  }
+  .home-tag.home{ background:#e2ede6; color: var(--win); }
+  .home-tag.away{ background:#ede8de; color: var(--muted); }
+
+  .result-btns{ display:flex; gap:6px; flex-shrink:0; }
+  .result-btns button{
+    width: 40px; height: 40px;
+    border-radius: 8px;
+    border: 1px solid #ddd8c8;
+    background: #fbfaf5;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .result-btns button.active-w{ background: var(--win); color:#fff; border-color: var(--win); }
+  .result-btns button.active-l{ background: var(--loss); color:#fff; border-color: var(--loss); }
+
+  .score-line{ font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .score-line b{ color: var(--ink); }
+
+  .footer-note{
+    text-align:center;
+    font-size: 11.5px;
+    color: var(--muted);
+    padding: 10px 20px 30px;
+  }
+  .sr-only{
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+  }
+</style>
+</head>
+<body>
+
+<h2 class="sr-only">Elmwood Raiders 8th grade volleyball schedule and season record, with tappable win/loss buttons on each game that sync for everyone who opens this page.</h2>
+
+<div class="header">
+  <div class="ball-sm b1">🏐</div>
+  <div class="ball-bg">🏐</div>
+  <div class="content">
+  <h1>Elmwood Raiders</h1>
+  <p>8TH GRADE VOLLEYBALL</p>
+  <div class="record">
+    <div class="box wins"><div class="n" id="winCount">0</div><div class="l">Wins</div></div>
+    <div class="box losses"><div class="n" id="lossCount">0</div><div class="l">Losses</div></div>
+    <div class="box"><div class="n" id="playedCount">0/0</div><div class="l">Played</div></div>
+  </div>
+  </div>
+</div>
+
+<div class="list" id="gameList"></div>
+
+<div class="footer-note">Tap W or L after a game. Updates everyone who has this page saved.</div>
+
+<script>
+const GAMES = [
+  { id:"g1",  date:"2026-08-25", opponent:"Shiloh",       home:true,  time:"TBD" },
+  { id:"g2",  date:"2026-08-27", opponent:"Woodland",     home:true,  time:"TBD" },
+  { id:"g3",  date:"2026-08-31", opponent:"Lincoln",      home:true,  time:"TBD" },
+  { id:"g4",  date:"2026-09-01", opponent:"Central Junior High",home:true,  time:"TBD" },
+  { id:"g5",  date:"2026-09-08", opponent:"George Junior High",    home:false, time:"TBD" },
+  { id:"g6",  date:"2026-09-09", opponent:"Washington",   home:false, time:"TBD" },
+  { id:"g7",  date:"2026-09-14", opponent:"Oakdale",      home:true,  time:"TBD" },
+  { id:"g8",  date:"2026-09-15", opponent:"Sonora",       home:true,  time:"TBD" },
+  { id:"g9",  date:"2026-09-21", opponent:"Ramay",        home:false, time:"TBD" },
+  { id:"g10", date:"2026-09-22", opponent:"Chaffin",      home:true,  time:"TBD" },
+  { id:"g11", date:"2026-09-28", opponent:"Fulbright",    home:true,  time:"TBD" },
+  { id:"g12", date:"2026-09-29", opponent:"Southwest Middle School",   home:false, time:"TBD" },
+  { id:"g13", date:"2026-10-05", opponent:"Darby",        home:false, time:"TBD" },
+  { id:"g14", date:"2026-10-06", opponent:"Ramsey",       home:true,  time:"TBD" },
+  { id:"g15", date:"2026-10-12", opponent:"Grimsely",     home:false, time:"TBD" },
+  { id:"g16", date:"2026-10-13", opponent:"Kimmons",      home:false, time:"TBD" },
+  { id:"g17", date:"2026-10-19", opponent:"Lingle",       home:true,  time:"TBD" },
+  { id:"g18", date:"2026-10-20", opponent:"Kirksey",      home:true,  time:"TBD" },
+];
+
+const dowNames = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+
+function fmtDate(iso){
+  const d = new Date(iso + "T00:00:00");
+  return { dow: dowNames[d.getDay()], num: d.getDate(), month: d.toLocaleString("en-US",{month:"short"}) };
+}
+
+async function loadResults(){
+  try{
+    const res = await window.storage.get("volleyball-results", true);
+    return res ? JSON.parse(res.value) : {};
+  }catch(e){ return {}; }
+}
+
+async function saveResult(gameId, value){
+  const current = await loadResults();
+  if(current[gameId] === value){
+    delete current[gameId];
+  }else{
+    current[gameId] = value;
+  }
+  await window.storage.set("volleyball-results", JSON.stringify(current), true);
+  return current;
+}
+
+function renderSummary(results){
+  let wins=0, losses=0;
+  Object.values(results).forEach(v=>{ if(v==="W") wins++; if(v==="L") losses++; });
+  document.getElementById("winCount").textContent = wins;
+  document.getElementById("lossCount").textContent = losses;
+  document.getElementById("playedCount").textContent = (wins+losses) + "/" + GAMES.length;
+}
+
+function renderGames(results){
+  const list = document.getElementById("gameList");
+  list.innerHTML = "";
+  GAMES.forEach(g=>{
+    const d = fmtDate(g.date);
+    const result = results[g.id];
+    const row = document.createElement("div");
+    row.className = "game";
+    row.innerHTML = `
+      <div class="date"><div class="dow">${d.month}</div><div class="num">${d.num}</div></div>
+      <div class="info">
+        <div class="weekday">${d.dow}</div>
+        <div class="opp">vs ${g.opponent}<span class="home-tag ${g.home ? 'home':'away'}">${g.home ? 'Home':'Away'}</span></div>
+        <div class="meta">${g.time}</div>
+      </div>
+      <div class="result-btns">
+        <button data-id="${g.id}" data-v="W" class="${result==='W' ? 'active-w' : ''}" aria-label="Mark win vs ${g.opponent}">W</button>
+        <button data-id="${g.id}" data-v="L" class="${result==='L' ? 'active-l' : ''}" aria-label="Mark loss vs ${g.opponent}">L</button>
+      </div>
+    `;
+    list.appendChild(row);
+  });
+
+  list.querySelectorAll("button").forEach(btn=>{
+    btn.addEventListener("click", async ()=>{
+      const id = btn.getAttribute("data-id");
+      const v = btn.getAttribute("data-v");
+      const updated = await saveResult(id, v);
+      renderGames(updated);
+      renderSummary(updated);
+    });
+  });
+}
+
+(async ()=>{
+  const results = await loadResults();
+  renderGames(results);
+  renderSummary(results);
+})();
+</script>
+
+</body>
+</html>
